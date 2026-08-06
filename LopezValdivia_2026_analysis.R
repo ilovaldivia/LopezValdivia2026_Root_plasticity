@@ -1,6 +1,6 @@
 #######################################################################################
 #                                                                                     #
-#   Lopez-Valdivia 2026                                                               #
+#   Lopez-Valdivia et al 2026                                                         #
 #   Root phenotypic plasticity improves yield stability                               #
 #   when directed toward an adaptive integrated phenotype                             #
 #                                                                                     #
