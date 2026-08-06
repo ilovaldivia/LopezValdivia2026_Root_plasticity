@@ -1,2 +1,2 @@
 # Root_plasticity
-This repository contains all the information and code needed for the data analysis of the WiDiv data. 
+This repository contains the phenotypic data (Maize and Barley ALL) and code needed to replicate the results from Lopez-Valdivia et al., 2026. 
